@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SurPalta — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #11141e;
+      --surface: #191d2b;
+      --stroke: #343b52;
+      --saffron: #ebb052;
+      --sage: #67bc91;
+      --ivory: #f3f0ea;
+      --muted: #a5acc0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--ivory);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--stroke);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0.35rem 0 0.4rem;
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .summary {
+      background: var(--surface);
+      border: 1px solid var(--stroke);
+      border-left: 3px solid var(--sage);
+      border-radius: 10px;
+      padding: 1rem 1.2rem;
+      margin: 1.5rem 0;
+    }
+    h2 {
+      margin-top: 2rem;
+      margin-bottom: 0.6rem;
+      font-size: 1.2rem;
+      color: var(--saffron);
+    }
+    p, li {
+      color: var(--ivory);
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li + li {
+      margin-top: 0.45rem;
+    }
+    a {
+      color: var(--saffron);
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--stroke);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">SurPalta</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 26, 2026 &middot; Package: <code>com.surpalta.app</code></p>
+    </header>
+
+    <div class="summary">
+      <strong>Short version:</strong> SurPalta is an offline Hindustani classical music practice app.
+      SurPalta itself does not collect, transmit, sell, or share any personal data, audio recordings,
+      or usage analytics. Microphone audio is processed strictly on your device.
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>
+      SurPalta does not require an account, does not request internet access permission, and does not include
+      advertising, tracking, or third-party analytics SDKs. SurPalta never transmits personal information,
+      microphone audio, or practice history to any developer or third-party server.
+    </p>
+
+    <h2>2. Microphone Access (<code>RECORD_AUDIO</code>)</h2>
+    <p>SurPalta requests access to your device microphone only when you start a practice session or use the tonic finder. Microphone input is used strictly on-device to:</p>
+    <ul>
+      <li>Detect your vocal pitch in real time and compute post-session intonation feedback.</li>
+      <li>Temporarily cache your most recent practice take inside the app's private cache directory so you can listen back to your own voice during that session. The temporary recording is overwritten on your next take, excluded from Android device backups, and never uploaded anywhere.</li>
+    </ul>
+
+    <h2>3. Local Storage &amp; Android Device Backup</h2>
+    <p>SurPalta stores only the following data locally in private app storage:</p>
+    <ul>
+      <li><strong>Practice preferences</strong> (chosen tonic <code>S</code>, <em>thāṭ</em>, practice mode, tempo, pitch strictness, visual preference, last practiced pattern, and onboarding state).</li>
+      <li><strong>Practice session summaries</strong> (date, mode, <em>thāṭ</em>, accuracy metrics, and per-<em>svar</em> pitch tendencies) so you can view your progress over time. You can discard any session from the report screen, delete individual entries in Progress, or clear all data at any time by clearing app storage or uninstalling SurPalta.</li>
+    </ul>
+    <p>
+      If you have <strong>Android Auto Backup</strong> enabled in your device settings, Android may back up
+      your local practice preferences and session summaries to your personal Google account so they can be
+      restored when you switch phones. This backup is controlled solely by your Android system settings and
+      never includes cached microphone recordings; SurPalta's developer has no access to it.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      Because SurPalta collects no personal data of any kind and operates entirely offline, it does not knowingly
+      collect information from children or any other users.
+    </p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>
+      If future versions of SurPalta introduce optional features that handle data differently, this policy will
+      be updated before those features are released and the effective date above will change.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      Questions about this privacy policy can be sent to
+      <a href="mailto:asifm.inbox@gmail.com">asifm.inbox@gmail.com</a>.
+    </p>
+
+    <footer>
+      SurPalta &mdash; Offline Hindustani classical <em>riyāz</em> companion.
+    </footer>
+  </main>
+</body>
+</html>
